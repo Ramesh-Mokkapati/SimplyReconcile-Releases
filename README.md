@@ -25,8 +25,11 @@ Native Windows x64 application (C++ and MFC), with a command-line tool built on 
 
 ## Download
 
-**The first release is not published yet.** Downloads will appear here and on the
-[releases page](https://github.com/Ramesh-Mokkapati/SimplyReconcile-Releases/releases).
+**[Download Simply Reconcile setup for Windows (64-bit)](https://github.com/Ramesh-Mokkapati/SimplyReconcile-Releases/releases/latest/download/SimplyReconcile-setup-x64.exe)**, or the
+[portable zip](https://github.com/Ramesh-Mokkapati/SimplyReconcile-Releases/releases/latest/download/SimplyReconcile-win-x64.zip).
+
+Latest version: **1.0.1**. No account is needed to download.
+[All versions and release notes](https://github.com/Ramesh-Mokkapati/SimplyReconcile-Releases/releases).
 
 **Needs:** Windows 10 or 11, 64-bit. The portable zip also needs the
 [Microsoft Visual C++ 2015-2022 Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
@@ -46,9 +49,15 @@ you choose and download them yourself, and they can be several gigabytes. Neithe
 
 ## Installing
 
-Once the first release is out: run the setup (it needs administrator rights and an internet connection for Simply
-AI), then start **Simply Reconcile** and press **F1** for help. Windows may show *Windows protected your PC*; click
-**More info**, then **Run anyway**.
+1. Run [the setup](https://github.com/Ramesh-Mokkapati/SimplyReconcile-Releases/releases/latest/download/SimplyReconcile-setup-x64.exe). It needs administrator rights, installs Simply
+   Reconcile, and, if Simply AI is not installed yet, downloads and installs its latest version. Without a network,
+   Simply Reconcile still installs. (Or unzip the portable zip anywhere; it does not install Simply AI.)
+2. Start **Simply Reconcile**. Press **F1** for help.
+3. Windows may show *Windows protected your PC*, because the program is not code-signed yet. Click **More info**,
+   then **Run anyway**.
+
+**Checking the download:** every file on the releases page has a `.sha256` file next to it. In PowerShell,
+`Get-FileHash SimplyReconcile-setup-x64.exe` should show the same value.
 
 ## Features
 
